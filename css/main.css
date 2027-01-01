@@ -226,3 +226,28 @@ body {
 .c {
   color: #004140;
 }
+
+@media (max-width: 768px) {
+  body {
+    height: auto;
+    min-height: 100vh;
+    padding: 24px 16px;
+  }
+  .container {
+    width: 100%;
+    max-width: 360px;
+    height: auto;
+    margin-top: 0;
+    flex-direction: column;
+    border-radius: 8px;
+    overflow: hidden;
+  }
+  .container-div {
+    width: 100%;
+    padding: 40px 32px;
+  }
+
+  .text {
+    margin-bottom: 32px;
+  }
+}
